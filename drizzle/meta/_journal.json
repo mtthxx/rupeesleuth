@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796616056067,
+      "tag": "0000_dashing_bloodaxe",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796616910561,
+      "tag": "0001_nostalgic_wild_pack",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796617583992,
+      "tag": "0002_absent_abomination",
+      "breakpoints": true
+    }
+  ]
+}

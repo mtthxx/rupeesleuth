@@ -1,0 +1,1 @@
+ALTER TABLE `transactions` ADD `accounting_mode` text DEFAULT 'personal' NOT NULL;
